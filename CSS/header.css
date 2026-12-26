@@ -1,0 +1,59 @@
+.web {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #4d5ae5;
+}
+.header-link {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2e2f42;
+}
+
+.header-features {
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+}
+.header-team {
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+}
+.header-portfolio {
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+}
+.header-features:hover,
+.header-features:focus {
+  color: #404bbf;
+}
+
+.header-team:hover,
+.header-team:focus {
+  color: #404bbf;
+}
+
+.header-portfolio:hover,
+.header-portfolio:focus {
+  color: #404bbf;
+}
+.header-mail:hover,
+.header-mail:focus {
+  color: #404bbf;
+}
+.header-tel:hover,
+.header-tel:focus {
+  color: #404bbf;
+}
